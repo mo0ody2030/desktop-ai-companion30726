@@ -1,0 +1,13 @@
+{
+  "memory": {
+    "userName": "Abu Rayyan",
+    "notes": "A creative full-stack software engineer working with high-performance web applications, React, and TypeScript.",
+    "savedFacts": [
+      "Prefers React functional components and clean state management.",
+      "Interested in real-time visual-multimodal agent interactions."
+    ],
+    "selectedVoice": "Selena Gomez"
+  },
+  "sessions": [],
+  "matrix": []
+}

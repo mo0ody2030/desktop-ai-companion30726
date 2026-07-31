@@ -1,0 +1,6 @@
+{
+  "name": "Desktop AI Companion",
+  "description": "An elite real-time Desktop AI Companion and Expert Programming Assistant with live screen and audio streaming.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
